@@ -1,0 +1,6 @@
+{
+  "name": "PredictX IoT",
+  "description": "Comprehensive IoT-based predictive maintenance platform with real-time sensor monitoring, predictive analytics, and automated alerting systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
